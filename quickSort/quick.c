@@ -26,7 +26,6 @@ void quickSort(int arr[], int low, int high){
 
 int main(){
 
-    //partition 
     int T[]={14,3,6,24,5,10};
     int n = 6; // size is 6 from o to 5 !!
     printf("Before sorting: ");
